@@ -17,7 +17,7 @@ export default function App() {
     setError("");
 
     try {
-      const response = await axios.post("http://127.0.0.1:8000/run", { code });
+      const response = await axios.post("https://python-compiler-backend-production.up.railway.app/run", { code });
       if (response.data.error) {
         setError(response.data.error);
       } else {
